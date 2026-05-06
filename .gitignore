@@ -1,0 +1,7 @@
+
+```text
+bin/
+obj/
+.vs/
+.vscode/
+*.user
